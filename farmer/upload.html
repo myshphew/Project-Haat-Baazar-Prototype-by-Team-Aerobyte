@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="bn">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>পণ্য যোগ করুন — হাট বাজার</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" type="image/png" href="../Haat%20Bazar%20Logo.png" />
+  </head>
+  <body>
+    <div class="layout">
+      <aside class="sidebar">
+        <div class="side-brand">
+          <a class="brand" href="index.html"
+            ><img class="brand-mark" src="../Haat%20Bazar%20Logo.png" alt="" />হাট বাজার</a
+          >
+          <div class="side-sub">কৃষক পোর্টাল</div>
+        </div>
+        <a class="nav-link" href="index.html">◷  আজ</a
+        ><a class="nav-link" href="listings.html">▤  মজুত</a
+        ><a class="nav-link active" href="upload.html"
+          >＋  পণ্য যোগ করুন</a
+        >
+      </aside>
+      <div class="main">
+        <header class="topbar">
+          <a class="brand" href="index.html"
+            ><img class="brand-mark" src="../Haat%20Bazar%20Logo.png" alt="" />হাট বাজার</a
+          >
+          <div class="top-right">
+            <a class="avatar" href="profile.html" aria-label="প্রোফাইল">র</a>
+          </div>
+        </header>
+        <main class="page">
+          <div class="welcome">
+            <div>
+              <h1>পণ্য যোগ করুন</h1>
+              <p>সবজির নাম, পরিমাণ ও দাম দিয়ে মজুত তৈরি করুন।</p>
+            </div>
+            <span class="date-pill">নতুন মজুত</span>
+          </div>
+          <form
+            class="panel form-grid"
+            onsubmit="
+              event.preventDefault();
+              location.href = 'listings.html';
+            "
+          >
+            <div class="form-full">
+              <label class="field-label">সবজির ছবি</label
+              ><label class="upload"
+                ><input
+                  type="file"
+                  accept="image/*"
+                  style="max-width: 100%"
+                /><b>ছবি যোগ করুন</b
+                ><small>পরিষ্কার, আলোযুক্ত ছবি বেছে নিন (ঐচ্ছিক)</small></label
+              >
+            </div>
+            <div>
+              <label class="field-label">সবজির নাম</label
+              ><select class="field" required>
+                <option value="">সবজি বাছুন</option>
+                <option>পালং শাক</option>
+                <option>টমেটো</option>
+                <option>আলু</option>
+                <option>গাজর</option>
+                <option>বেগুন</option>
+                <option>কাঁচা মরিচ</option>
+                <option>ফুলকপি</option>
+              </select>
+            </div>
+            <div>
+              <label class="field-label">উপলভ্য পরিমাণ (কেজি)</label
+              ><input
+                class="field"
+                type="number"
+                min="1"
+                placeholder="যেমন: 50"
+                required
+              />
+            </div>
+            <div class="form-full">
+              <label class="field-label">প্রতি কেজি দাম (৳) — ঐচ্ছিক</label
+              ><input
+                class="field"
+                type="number"
+                min="1"
+                placeholder="যেমন: 35"
+              /><small class="field-hint"
+                >দাম দিতে না চাইলে এই ঘরটি খালি রাখুন।</small
+              >
+            </div>
+            <div
+              class="form-full"
+              style="display: flex; gap: 9px; justify-content: flex-end"
+            >
+              <a class="btn btn-light" href="listings.html">বাতিল</a
+              ><button class="btn" type="submit">
+                মজুত প্রকাশ করুন →</button
+              >
+            </div>
+          </form>
+        </main>
+      </div>
+    </div>
+    <nav class="mobile-nav">
+      <a href="index.html"><b>◷</b>আজ</a
+      ><a class="primary active" href="upload.html"><b>＋</b>পণ্য যোগ</a
+      ><a href="listings.html"><b>▤</b>মজুত</a>
+    </nav>
+  </body>
+</html>

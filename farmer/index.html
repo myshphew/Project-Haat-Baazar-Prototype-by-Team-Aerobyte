@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="bn">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>আজ — হাট বাজার</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" type="image/png" href="../Haat%20Bazar%20Logo.png" />
+  </head>
+  <body>
+    <div class="layout">
+      <aside class="sidebar">
+        <div class="side-brand">
+          <a class="brand" href="index.html"
+            ><img class="brand-mark" src="../Haat%20Bazar%20Logo.png" alt="" />হাট বাজার</a
+          >
+          <div class="side-sub">কৃষক পোর্টাল</div>
+        </div>
+        <a class="nav-link active" href="index.html">◷  আজ</a
+        ><a class="nav-link" href="listings.html">▤  মজুত</a
+        ><a class="nav-link" href="upload.html">＋  পণ্য যোগ করুন</a>
+      </aside>
+      <div class="main">
+        <header class="topbar">
+          <a class="brand" href="index.html"
+            ><img class="brand-mark" src="../Haat%20Bazar%20Logo.png" alt="" />হাট বাজার</a
+          >
+          <div class="top-right">
+            <span style="font-size: 12px; color: var(--muted)"
+              >কৃষক পোর্টাল</span
+            ><a class="avatar" href="profile.html" aria-label="প্রোফাইল">র</a>
+          </div>
+        </header>
+        <main class="page">
+          <div class="welcome">
+            <div>
+              <h1>শুভ দিন, রহিম</h1>
+              <p>
+                আগামীকালের সংগ্রহ প্রস্তুত করুন, আয় দেখুন এবং মজুত হালনাগাদ
+                করুন।
+              </p>
+            </div>
+            <span class="date-pill">০৩ ডিসেম্বর ২০২৬</span>
+          </div>
+
+          <!-- আগামীকালের সংগ্রহ বিজ্ঞপ্তি -->
+          <section class="notice" aria-labelledby="collect-title">
+            <div class="notice-top">
+              <h3 id="collect-title">আগামীকালের সংগ্রহের প্রস্তুতি</h3>
+              <span class="tag gold">আগামীকাল · ০৪ ডিসেম্বর</span>
+            </div>
+            <p>
+              সময়টি এজেন্টের দেওয়া একটি আনুমান — নিশ্চিত সময় নয়।
+            </p>
+            <div class="delivery-row">
+              <div class="veg-icon">🚚</div>
+              <div>
+                <strong>আনুমানিক সংগ্রহ</strong
+                ><small>খামারে সংগ্রহ · এজেন্টের অনুমান</small>
+              </div>
+              <div class="delivery-qty">প্রায় সকাল 8:30</div>
+            </div>
+            <label class="check-row">
+              <input type="checkbox" class="ready-check" />
+              <span class="cr-main"
+                ><strong>পালং শাক</strong
+                ><small>আগামীকালের জন্য চাওয়া হয়েছে</small></span
+              >
+              <span class="cr-qty">25 কেজি</span>
+            </label>
+            <label class="check-row">
+              <input type="checkbox" class="ready-check" />
+              <span class="cr-main"
+                ><strong>টমেটো</strong
+                ><small>আগামীকালের জন্য চাওয়া হয়েছে</small></span
+              >
+              <span class="cr-qty">40 কেজি</span>
+            </label>
+            <div class="ready-bar">
+              <span class="ready-count" id="readyCount" role="status" aria-live="polite"
+                >0 / 2 টি প্রস্তুত · 0 / 65 কেজি</span
+              >
+              <button class="btn" id="readyBtn" type="button">
+                সব প্রস্তুত করেছি
+              </button>
+            </div>
+            <p class="ready-done" id="readyDone" role="status" hidden>
+              ✓ প্রস্তুতি সম্পন্ন হয়েছে।
+            </p>
+          </section>
+
+          <!-- আয়ের স্ট্রিপ -->
+          <a class="earnings-strip" href="profile.html#earnings">
+            <div>
+              <small>এই মাসের আয় (নমুনা)</small>
+              <strong>৳8,450</strong>
+            </div>
+            <div class="strip-right">
+              <span class="strip-meta">পরবর্তী পেমেন্ট · ০৫ ডিসে · ৳2,150</span>
+              <span class="strip-go">বিস্তারিত →</span>
+            </div>
+          </a>
+
+          <!-- মজুতের সংক্ষিপ্ত রূপ -->
+          <div class="section-head">
+            <h2>আপনার মজুত</h2>
+            <a href="listings.html">সব দেখুন →</a>
+          </div>
+          <div class="listing-grid two">
+            <div class="listing-card stack" data-kg="45" data-status="available">
+              <div class="listing-head">
+                <div class="veg-icon"><img src="../images/vegetables/palong-shak.jpg" alt="পালং শাক" /></div>
+                <div class="listing-name">
+                  <b>পালং শাক</b><small>৳35 / কেজি</small>
+                </div>
+                <span class="status">মজুত আছে</span>
+              </div>
+              <div class="listing-foot">
+                <span class="muted">মজুত</span>
+                <div class="qty-stepper" data-kg="45">
+                  <button
+                    class="qty-btn"
+                    data-dir="-1"
+                    type="button"
+                    aria-label="পালং শাকের পরিমাণ কমান"
+                  >
+                    −
+                  </button>
+                  <span class="qty-val">45 কেজি</span>
+                  <button
+                    class="qty-btn"
+                    data-dir="1"
+                    type="button"
+                    aria-label="পালং শাকের পরিমাণ বাড়ান"
+                  >
+                    +
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="listing-card stack" data-kg="60" data-status="available">
+              <div class="listing-head">
+                <div class="veg-icon"><img src="../images/vegetables/tomato.jpg" alt="টমেটো" /></div>
+                <div class="listing-name">
+                  <b>টমেটো</b><small>৳42 / কেজি</small>
+                </div>
+                <span class="status">মজুত আছে</span>
+              </div>
+              <div class="listing-foot">
+                <span class="muted">মজুত</span>
+                <div class="qty-stepper" data-kg="60">
+                  <button
+                    class="qty-btn"
+                    data-dir="-1"
+                    type="button"
+                    aria-label="টমেটোর পরিমাণ কমান"
+                  >
+                    −
+                  </button>
+                  <span class="qty-val">60 কেজি</span>
+                  <button
+                    class="qty-btn"
+                    data-dir="1"
+                    type="button"
+                    aria-label="টমেটোর পরিমাণ বাড়ান"
+                  >
+                    +
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </main>
+      </div>
+    </div>
+    <nav class="mobile-nav">
+      <a class="active" href="index.html"><b>◷</b>আজ</a
+      ><a class="primary" href="upload.html"><b>＋</b>পণ্য যোগ</a
+      ><a href="listings.html"><b>▤</b>মজুত</a>
+    </nav>
+    <script>
+      (function () {
+        var checks = Array.prototype.slice.call(
+          document.querySelectorAll(".ready-check"),
+        );
+        var count = document.getElementById("readyCount");
+        var btn = document.getElementById("readyBtn");
+        var done = document.getElementById("readyDone");
+        function update() {
+          var ready = 0;
+          var readyKg = 0;
+          var totalKg = 0;
+          checks.forEach(function (c) {
+            var row = c.closest(".check-row");
+            var kg = parseInt(
+              (row.querySelector(".cr-qty") || {}).textContent,
+              10,
+            );
+            if (!isNaN(kg)) totalKg += kg;
+            if (c.checked) {
+              ready += 1;
+              if (!isNaN(kg)) readyKg += kg;
+            }
+            row.classList.toggle("done", c.checked);
+          });
+          count.textContent =
+            ready +
+            " / " +
+            checks.length +
+            " টি প্রস্তুত · " +
+            readyKg +
+            " / " +
+            totalKg +
+            " কেজি";
+          var all = ready === checks.length;
+          done.hidden = !all;
+          btn.disabled = all;
+          btn.textContent = all ? "প্রস্তুত ✓" : "সব প্রস্তুত করেছি";
+        }
+        checks.forEach(function (c) {
+          c.addEventListener("change", update);
+        });
+        btn.addEventListener("click", function () {
+          checks.forEach(function (c) {
+            c.checked = true;
+          });
+          update();
+        });
+
+        /* মজুত আপডেটের স্টেপার */
+        Array.prototype.forEach.call(
+          document.querySelectorAll(".qty-stepper"),
+          function (s) {
+            var val = parseInt(s.getAttribute("data-kg"), 10);
+            var out = s.querySelector(".qty-val");
+            var card = s.closest(".listing-card");
+            s.querySelectorAll(".qty-btn").forEach(function (b) {
+              b.addEventListener("click", function () {
+                val = Math.max(0, val + parseInt(b.getAttribute("data-dir"), 10));
+                s.setAttribute("data-kg", val);
+                out.textContent = val + " কেজি";
+                if (card) {
+                  card.setAttribute("data-kg", val);
+                  var st = card.querySelector(".status");
+                  if (st) {
+                    var sold = val <= 0;
+                    st.textContent = sold ? "মজুত নেই" : "মজুত আছে";
+                    st.classList.toggle("pending", sold);
+                    card.setAttribute(
+                      "data-status",
+                      sold ? "sold" : "available",
+                    );
+                  }
+                }
+              });
+            });
+          },
+        );
+      })();
+    </script>
+  </body>
+</html>

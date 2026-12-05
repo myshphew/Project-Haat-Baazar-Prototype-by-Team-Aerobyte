@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="bn">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>আপনার কার্ট — হাট বাজার</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" type="image/png" href="../Haat%20Bazar%20Logo.png" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="shell">
+        <a class="brand" href="index.html"
+          ><img class="brand-mark" src="../Haat%20Bazar%20Logo.png" alt="" />হাট বাজার</a
+        >
+        <a class="avatar" href="profile.html" aria-label="প্রোফাইল">ম</a>
+      </div>
+    </header>
+    <main class="shell content">
+      <div class="page-title">
+        <h1>আপনার কার্ট</h1>
+        <span class="muted" id="cartCount">২টি পণ্য · ৩ কেজি</span>
+      </div>
+
+      <div class="panel" id="cartPanel">
+        <div class="cart-row" data-price="35" data-qty="1">
+          <div class="cart-art"><img src="../images/vegetables/palong-shak.jpg" alt="পালং শাক" /></div>
+          <div class="cart-main">
+            <b>পালং শাক</b>
+            <small>রহিম উদ্দিন · সাভার</small>
+            <small>৳35 / কেজি</small>
+          </div>
+          <div class="cart-line-total">৳35</div>
+          <div class="cart-actions">
+            <div class="stepper sm">
+              <button
+                class="qty-btn"
+                data-dir="-1"
+                type="button"
+                aria-label="পালং শাকের পরিমাণ কমান"
+              >
+                −
+              </button>
+              <span class="qty-val">1 কেজি</span>
+              <button
+                class="qty-btn"
+                data-dir="1"
+                type="button"
+                aria-label="পালং শাকের পরিমাণ বাড়ান"
+              >
+                +
+              </button>
+            </div>
+            <button class="remove-btn" type="button">সরান</button>
+          </div>
+        </div>
+        <div class="cart-row" data-price="55" data-qty="2">
+          <div class="cart-art"><img src="../images/vegetables/gajar.jpg" alt="গাজর" /></div>
+          <div class="cart-main">
+            <b>গাজর</b>
+            <small>আবদুল করিম · কেরানীগঞ্জ</small>
+            <small>৳55 / কেজি</small>
+          </div>
+          <div class="cart-line-total">৳110</div>
+          <div class="cart-actions">
+            <div class="stepper sm">
+              <button
+                class="qty-btn"
+                data-dir="-1"
+                type="button"
+                aria-label="গাজরের পরিমাণ কমান"
+              >
+                −
+              </button>
+              <span class="qty-val">2 কেজি</span>
+              <button
+                class="qty-btn"
+                data-dir="1"
+                type="button"
+                aria-label="গাজরের পরিমাণ বাড়ান"
+              >
+                +
+              </button>
+            </div>
+            <button class="remove-btn" type="button">সরান</button>
+          </div>
+        </div>
+        <div class="list-row">
+          <span class="muted">উপমোট</span><b id="subtotal">৳145</b>
+        </div>
+        <div class="list-row">
+          <span class="muted">ডেলিভারি <small>(নমুনা হিসাব)</small></span
+          ><b>৳40</b>
+        </div>
+        <div class="list-row">
+          <b>মোট</b><span class="total" id="total">৳185</span>
+        </div>
+        <a
+          class="btn"
+          href="checkout.html"
+          style="width: 100%; margin-top: 12px"
+          >চেকআউট করুন →</a
+        >
+      </div>
+
+      <div class="empty-state" id="cartEmpty" hidden>
+        <div class="es-icon"><svg xmlns="http://www.w3.org/2000/svg" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="var(--leaf)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9.5" cy="20.5" r="1.5"/><circle cx="18.5" cy="20.5" r="1.5"/><path d="M2 3.5h3.2l2.7 13.1a1.8 1.8 0 0 0 1.8 1.4h8.4a1.8 1.8 0 0 0 1.8-1.4L21.5 7H6.4"/></svg></div>
+        <h3>আপনার কার্ট খালি</h3>
+        <p>কিছু তাজা সবজি যোগ করুন, এখানে দেখা যাবে।</p>
+        <a class="btn" href="index.html">তাজা সবজি দেখুন →</a>
+      </div>
+
+      <a class="muted" style="font-size: 12px; display: inline-block; padding: 12px 6px; margin: -12px 0" href="index.html"
+        >← আরও কেনাকাটা করুন</a
+      >
+    </main>
+    <script>
+      (function () {
+        var rows = Array.prototype.slice.call(
+          document.querySelectorAll(".cart-row"),
+        );
+        var panel = document.getElementById("cartPanel");
+        var empty = document.getElementById("cartEmpty");
+        var count = document.getElementById("cartCount");
+        var subtotal = document.getElementById("subtotal");
+        var total = document.getElementById("total");
+        var DELIVERY = 40;
+
+        function recalc() {
+          var sum = 0;
+          var kg = 0;
+          var items = 0;
+          rows.forEach(function (r) {
+            if (r.hidden) return;
+            var price = parseInt(r.getAttribute("data-price"), 10);
+            var qty = parseInt(r.getAttribute("data-qty"), 10);
+            sum += price * qty;
+            kg += qty;
+            items++;
+            r.querySelector(".cart-line-total").textContent = "৳" + price * qty;
+            r.querySelector(".qty-val").textContent = qty + " কেজি";
+          });
+          subtotal.textContent = "৳" + sum;
+          total.textContent = "৳" + (items ? sum + DELIVERY : 0);
+          count.textContent =
+            items === 0
+              ? "আপনার কার্ট খালি"
+              : items + " টি পণ্য · " + kg + " কেজি";
+          panel.hidden = items === 0;
+          empty.hidden = items !== 0;
+        }
+
+        rows.forEach(function (r) {
+          var qty = parseInt(r.getAttribute("data-qty"), 10);
+          Array.prototype.forEach.call(
+            r.querySelectorAll(".qty-btn"),
+            function (b) {
+              b.addEventListener("click", function () {
+                qty = Math.max(
+                  1,
+                  Math.min(99, qty + parseInt(b.getAttribute("data-dir"), 10)),
+                );
+                r.setAttribute("data-qty", qty);
+                recalc();
+              });
+            },
+          );
+          r.querySelector(".remove-btn").addEventListener("click", function () {
+            r.hidden = true;
+            recalc();
+          });
+        });
+
+        recalc();
+      })();
+    </script>
+  </body>
+</html>

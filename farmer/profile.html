@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="bn">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>আমার প্রোফাইল — হাট বাজার</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" type="image/png" href="../Haat%20Bazar%20Logo.png" />
+  </head>
+  <body>
+    <div class="layout">
+      <aside class="sidebar">
+        <div class="side-brand">
+          <a class="brand" href="index.html"
+            ><img class="brand-mark" src="../Haat%20Bazar%20Logo.png" alt="" />হাট বাজার</a
+          >
+          <div class="side-sub">কৃষক পোর্টাল</div>
+        </div>
+        <a class="nav-link" href="index.html">◷  আজ</a
+        ><a class="nav-link" href="listings.html">▤  মজুত</a
+        ><a class="nav-link" href="upload.html">＋  পণ্য যোগ করুন</a>
+      </aside>
+      <div class="main">
+        <header class="topbar">
+          <a class="brand" href="index.html"
+            ><img class="brand-mark" src="../Haat%20Bazar%20Logo.png" alt="" />হাট বাজার</a
+          ><span class="muted" style="font-size: 12px">কৃষক অ্যাকাউন্ট</span>
+        </header>
+        <main class="page">
+          <div class="welcome">
+            <div>
+              <h1>আমার প্রোফাইল</h1>
+              <p>আপনার অ্যাকাউন্ট, আয় ও যোগাযোগের তথ্য।</p>
+            </div>
+          </div>
+          <div class="panel">
+            <div style="display: flex; align-items: center; gap: 12px">
+              <div
+                class="avatar"
+                style="width: 54px; height: 54px; font-size: 20px"
+              >
+                র
+              </div>
+              <div style="flex: 1; min-width: 0">
+                <b>রহিম উদ্দিন</b>
+                <div class="muted" style="font-size: 12px">
+                  কৃষক · সাভার, ঢাকা · ২০২৬ সাল থেকে
+                </div>
+              </div>
+              <button
+                class="edit-icon"
+                id="editProfileBtn"
+                type="button"
+                aria-label="প্রোফাইল সম্পাদনা করুন"
+                title="সম্পাদনা"
+              >
+                ✎
+              </button>
+            </div>
+          </div>
+
+          <!-- আয় -->
+          <div class="section-head" id="earnings">
+            <h2>আয়</h2>
+            <span class="muted" style="font-size: 12px">ডিসেম্বর 2026</span>
+          </div>
+          <div class="earning-card">
+            <small>এই মাসের নমুনা আয়</small><strong>৳8,450</strong>
+            <div class="due">নমুনা পেমেন্ট · ৫ ডিসেম্বর ২০২৬ · ৳2,150</div>
+          </div>
+          <div class="stats" style="margin-top: 12px">
+            <div class="stat">
+              <small>এ পর্যন্ত পরিশোধিত</small><strong>৳6,300</strong
+              ><span>২টি সম্পন্ন পেমেন্ট</span>
+            </div>
+            <div class="stat">
+              <small>বকেয়া পেমেন্ট</small><strong>৳2,150</strong
+              ><span>আনুমানিক ০৫ ডিসেম্বর</span>
+            </div>
+          </div>
+          <div class="section-head">
+            <h2>পেমেন্টের ইতিহাস</h2>
+          </div>
+          <div class="panel">
+            <div class="history-row">
+              <div>
+                <b>২৮ নভেম্বর ২০২৬</b>
+                <div class="muted">সবজি সংগ্রহ · 54 কেজি</div>
+              </div>
+              <div style="text-align: right">
+                <b>৳3,100</b>
+                <div class="tag">পরিশোধিত</div>
+              </div>
+            </div>
+            <div class="history-row">
+              <div>
+                <b>১৮ নভেম্বর ২০২৬</b>
+                <div class="muted">সবজি সংগ্রহ · 62 কেজি</div>
+              </div>
+              <div style="text-align: right">
+                <b>৳3,200</b>
+                <div class="tag">পরিশোধিত</div>
+              </div>
+            </div>
+            <div class="history-row">
+              <div>
+                <b>০৫ ডিসেম্বর ২০২৬</b>
+                <div class="muted">আসন্ন সংগ্রহ পেমেন্ট</div>
+              </div>
+              <div style="text-align: right">
+                <b>৳2,150</b>
+                <div class="tag gold">আসন্ন</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- অ্যাকাউন্ট — সম্পাদনা ফর্ম পপ-আপ ডায়ালগে (উপরে প্রোফাইল কার্ডের ✎ আইকন দিয়ে খোলা হয়) -->
+          <div class="section-head">
+            <h2>অ্যাকাউন্টের তথ্য</h2>
+            <button class="link-btn" id="editProfileBtn2" type="button">
+              সম্পাদনা করুন
+            </button>
+          </div>
+          <div class="panel">
+            <div class="history-row">
+              <span class="muted">পুরো নাম</span><b>রহিম উদ্দিন</b>
+            </div>
+            <div class="history-row">
+              <span class="muted">ফোন নম্বর</span><b>017XXXXXXXX</b>
+            </div>
+            <div class="history-row" style="border: 0">
+              <span class="muted">খামারের অবস্থান</span><b>সাভার, ঢাকা</b>
+            </div>
+          </div>
+          <a class="btn btn-light" href="index.html" style="width: 100%"
+            >সাইন আউট</a
+          >
+        </main>
+      </div>
+    </div>
+
+    <!-- প্রোফাইল সম্পাদনার পপ-আপ ডায়ালগ -->
+    <dialog class="edit-dialog" id="editProfileDialog" aria-labelledby="editDialogTitle">
+      <form
+        class="form-grid"
+        onsubmit="
+          event.preventDefault();
+          document.getElementById('editProfileDialog').close();
+          alert('প্রোফাইলের পরিবর্তন এই নমুনায় সংরক্ষিত হয় না।');
+        "
+      >
+        <div class="dialog-head">
+          <h3 id="editDialogTitle">প্রোফাইল সম্পাদনা</h3>
+          <button
+            class="dialog-close"
+            type="button"
+            id="closeDialogBtn"
+            aria-label="বন্ধ করুন"
+          >
+            ✕
+          </button>
+        </div>
+        <div>
+          <label class="field-label">পুরো নাম</label
+          ><input class="field" value="রহিম উদ্দিন" />
+        </div>
+        <div>
+          <label class="field-label">ফোন নম্বর</label
+          ><input class="field" type="tel" value="017XXXXXXXX" />
+        </div>
+        <div class="form-full">
+          <label class="field-label">খামারের অবস্থান</label
+          ><input class="field" value="সাভার, ঢাকা" />
+        </div>
+        <div class="form-full" style="display: flex; gap: 9px; justify-content: flex-end">
+          <button class="btn btn-light" type="button" id="cancelDialogBtn">
+            বাতিল
+          </button>
+          <button class="btn" type="submit">পরিবর্তন সংরক্ষণ</button>
+        </div>
+      </form>
+    </dialog>
+
+    <nav class="mobile-nav">
+      <a href="index.html"><b>◷</b>আজ</a
+      ><a class="primary" href="upload.html"><b>＋</b>পণ্য যোগ</a
+      ><a href="listings.html"><b>▤</b>মজুত</a>
+    </nav>
+    <script>
+      (function () {
+        var dialog = document.getElementById("editProfileDialog");
+        var openers = [
+          document.getElementById("editProfileBtn"),
+          document.getElementById("editProfileBtn2"),
+        ];
+        var closeBtn = document.getElementById("closeDialogBtn");
+        var cancelBtn = document.getElementById("cancelDialogBtn");
+
+        openers.forEach(function (btn) {
+          if (btn) {
+            btn.addEventListener("click", function () {
+              dialog.showModal();
+            });
+          }
+        });
+        closeBtn.addEventListener("click", function () {
+          dialog.close();
+        });
+        cancelBtn.addEventListener("click", function () {
+          dialog.close();
+        });
+        /* ডায়ালগের বাইরে ক্লিক করলে বন্ধ হবে */
+        dialog.addEventListener("click", function (e) {
+          if (e.target === dialog) dialog.close();
+        });
+      })();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="bn">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>চেকআউট — হাট বাজার</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" type="image/png" href="../Haat%20Bazar%20Logo.png" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="shell">
+        <a class="brand" href="index.html"
+          ><img class="brand-mark" src="../Haat%20Bazar%20Logo.png" alt="" />হাট বাজার</a
+        >
+      </div>
+    </header>
+    <main class="shell content">
+      <div class="page-title">
+        <h1>চেকআউট</h1>
+        <span class="muted"
+          >অর্ডারের তথ্য ও মোট খরচ দেখে নিন</span
+        >
+      </div>
+      <div class="detail-grid">
+        <section class="panel">
+          <h3>ডেলিভারির তথ্য</h3>
+          <label class="field-label" for="buyerName">পুরো নাম</label
+          ><input class="field" id="buyerName" autocomplete="name" value="মুশফিক হুসেন" /><label
+            class="field-label"
+            >ফোন নম্বর</label
+          ><input class="field" type="tel" autocomplete="tel" placeholder="01XXXXXXXXX" /><label
+            class="field-label"
+            >ডেলিভারি ঠিকানা</label
+          ><textarea
+            class="field"
+            rows="3"
+            placeholder="বাড়ি, রোড, এলাকা, জেলা"
+          ></textarea
+          ><label class="field-label">পেমেন্ট পদ্ধতি</label
+          ><select class="field">
+            <option>ক্যাশ অন ডেলিভারি</option>
+            <option>মোবাইল ফিন্যান্সিয়াল সার্ভিস</option>
+          </select>
+          <small class="field-hint"
+            >এটি নমুনা চেকআউট। পেমেন্ট ও ডেলিভারির ব্যবস্থা বাস্তব সেবায় নিশ্চিত করা হবে।</small
+          >
+        </section>
+        <section class="panel">
+          <h3>অর্ডারের সারাংশ</h3>
+          <div class="list-row">
+            <span
+              >পালং শাক · 1 কেজি<small>রহিম উদ্দিন · সাভার</small></span
+            ><b>৳35</b>
+          </div>
+          <div class="list-row">
+            <span
+              >গাজর · 2 কেজি<small>আবদুল করিম · কেরানীগঞ্জ</small></span
+            ><b>৳110</b>
+          </div>
+          <div class="list-row">
+            <span>ডেলিভারি <small>(নমুনা হিসাব)</small></span><b>৳40</b>
+          </div>
+          <div class="list-row">
+            <b>মোট পরিশোধযোগ্য</b><span class="total">৳185</span>
+          </div>
+          <label class="confirm-check">
+            <input type="checkbox" id="confirmChk" />
+            <span
+              >আমি আমার ডেলিভারির তথ্য ও অর্ডারের সারাংশ দেখে নিয়েছি।</span
+            >
+          </label>
+          <button
+            class="btn"
+            id="placeBtn"
+            style="width: 100%; margin-top: 12px"
+            disabled
+          >
+            অর্ডার করুন · ৳185
+          </button>
+        </section>
+      </div>
+    </main>
+    <script>
+      (function () {
+        var chk = document.getElementById("confirmChk");
+        var btn = document.getElementById("placeBtn");
+        chk.addEventListener("change", function () {
+          btn.disabled = !chk.checked;
+        });
+        btn.addEventListener("click", function () {
+          location.href = "confirmation.html";
+        });
+      })();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="bn">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>হাট বাজার — পোর্টাল বাছুন</title>
+    <link rel="icon" type="image/png" href="Haat%20Bazar%20Logo.png" />
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+Bengali:wght@400;500;600;700;800&display=swap");
+      :root {
+        --green: #244d35;
+        --gold: #e8c75a;
+        --rice: #f5f1e6;
+        --leaf: #77966c;
+        --terra: #c76f45;
+        --ink: #30332c;
+        --muted: #77796f;
+        --line: #e7e4da;
+        --white: #fff;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: #fbfaf6;
+        color: var(--ink);
+        font-family: Manrope, "Noto Sans Bengali", Arial, sans-serif;
+        font-size: 15px;
+        line-height: 1.65;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+      }
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+      .shell {
+        max-width: 960px;
+        margin: auto;
+        padding: 0 18px;
+        width: 100%;
+      }
+      .topbar {
+        border-bottom: 1px solid var(--line);
+        background: #fbfaf6;
+        padding: 10px 0;
+      }
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        min-height: 44px;
+        font-size: 19px;
+        font-weight: 800;
+        color: var(--green);
+      }
+      .brand-mark {
+        width: 34px;
+        height: 34px;
+        border-radius: 11px;
+      }
+      main.shell {
+        flex: 1;
+        padding: 40px 18px 48px;
+      }
+      .eyebrow {
+        font-size: 12px;
+        font-weight: 800;
+        letter-spacing: 0.04em;
+        color: var(--leaf);
+        text-transform: uppercase;
+        margin-bottom: 8px;
+      }
+      h1 {
+        font-size: 30px;
+        line-height: 1.25;
+        margin: 0 0 8px;
+        color: var(--green);
+      }
+      .sub {
+        color: var(--muted);
+        margin: 0 0 28px;
+        max-width: 520px;
+      }
+      .portals {
+        display: grid;
+        gap: 22px;
+      }
+      .portal {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+      .card {
+        display: block;
+        background: var(--white);
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        padding: 24px 22px;
+        transition: border-color 0.15s ease, transform 0.15s ease,
+          box-shadow 0.15s ease;
+      }
+      .card:hover {
+        border-color: var(--leaf);
+        transform: translateY(-2px);
+        box-shadow: 0 8px 22px rgba(48, 51, 44, 0.07);
+      }
+      .card:active {
+        transform: translateY(0);
+      }
+      .card-icon {
+        display: grid;
+        place-items: center;
+        width: 54px;
+        height: 54px;
+        border-radius: 16px;
+        background: var(--rice);
+        font-size: 28px;
+        margin-bottom: 14px;
+      }
+      .card h2 {
+        font-size: 19px;
+        margin: 0 0 6px;
+        color: var(--green);
+      }
+      .card p {
+        margin: 0 0 16px;
+        color: var(--muted);
+        font-size: 14px;
+      }
+      .cta {
+        display: inline-block;
+        font-weight: 800;
+        font-size: 14px;
+        color: var(--green);
+      }
+      .path {
+        align-self: flex-start;
+        font-size: 13px;
+        color: var(--muted);
+        padding: 6px 10px;
+        border: 1px dashed var(--line);
+        border-radius: 9px;
+        background: var(--white);
+        word-break: break-all;
+      }
+      .path:hover {
+        color: var(--green);
+        border-color: var(--leaf);
+      }
+      .path code {
+        font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+        font-size: 13px;
+      }
+      .note {
+        margin: 34px 0 0;
+        font-size: 12px;
+        color: var(--muted);
+      }
+      :focus-visible {
+        outline: 3px solid var(--terra);
+        outline-offset: 3px;
+      }
+      @media (min-width: 700px) {
+        .shell {
+          padding: 0 28px;
+        }
+        h1 {
+          font-size: 36px;
+        }
+        .portals {
+          grid-template-columns: 1fr 1fr;
+          gap: 26px;
+        }
+        main.shell {
+          padding: 56px 28px 64px;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+          transition-duration: 0.01ms !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="shell">
+        <span class="brand"
+          ><img class="brand-mark" src="Haat%20Bazar%20Logo.png" alt="" />হাট
+          বাজার</span
+        >
+      </div>
+    </header>
+    <main class="shell">
+      <div class="eyebrow">স্ট্যাটিক প্রোটোটাইপ</div>
+      <h1>কোন পোর্টালে যাবেন?</h1>
+      <p class="sub">
+        হাট বাজারের দুটি আলাদা অভিজ্ঞতা — একটি ক্রেতাদের জন্য, একটি কৃষকদের
+        জন্য। নিচের কার্ড থেকে বেছে নিন।
+      </p>
+
+      <div class="portals">
+        <div class="portal">
+          <a class="card" href="buyer/index.html">
+            <span class="card-icon" aria-hidden="true">🥬</span>
+            <h2>ক্রেতা মার্কেটপ্লেস</h2>
+            <p>
+              সবজি খুঁজুন, কৃষক ও দাম তুলনা করুন, কার্টে যোগ করে অর্ডার করুন।
+            </p>
+            <span class="cta">খুলুন →</span>
+          </a>
+          <a class="path" href="buyer/index.html"
+            ><code>buyer/index.html</code></a
+          >
+        </div>
+
+        <div class="portal">
+          <a class="card" href="farmer/index.html">
+            <span class="card-icon" aria-hidden="true">🌾</span>
+            <h2>কৃষক পোর্টাল</h2>
+            <p>
+              মজুত প্রকাশ ও হালনাগাদ করুন, আগামীকালের সংগ্রহ প্রস্তুত করুন।
+            </p>
+            <span class="cta">খুলুন →</span>
+          </a>
+          <a class="path" href="farmer/index.html"
+            ><code>farmer/index.html</code></a
+          >
+        </div>
+      </div>
+
+      <p class="note">
+        নমুনা প্রোটোটাইপ · কোনো ব্যাকএন্ড বা ডেটা সংরক্ষণ নেই।
+      </p>
+    </main>
+  </body>
+</html>

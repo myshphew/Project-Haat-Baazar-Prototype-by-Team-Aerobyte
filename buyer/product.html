@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="bn">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>পালং শাক — হাট বাজার</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" type="image/png" href="../Haat%20Bazar%20Logo.png" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="shell">
+        <a class="brand" href="index.html"
+          ><img class="brand-mark" src="../Haat%20Bazar%20Logo.png" alt="" />হাট বাজার</a
+        >
+        <div class="top-actions">
+          <a class="icon-link" href="cart.html" aria-label="কার্ট"
+            ><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9.5" cy="20.5" r="1.5"/><circle cx="18.5" cy="20.5" r="1.5"/><path d="M2 3.5h3.2l2.7 13.1a1.8 1.8 0 0 0 1.8 1.4h8.4a1.8 1.8 0 0 0 1.8-1.4L21.5 7H6.4"/></svg><span class="count">2</span></a
+          ><a class="avatar" href="profile.html" aria-label="প্রোফাইল">ম</a>
+        </div>
+      </div>
+    </header>
+    <main class="shell content">
+      <div class="crumb">
+        <a href="index.html">হোম</a> / সবজি / পালং শাক
+      </div>
+      <div class="detail-grid">
+        <div>
+          <div class="detail-art"><img src="../images/vegetables/palong-shak.jpg" alt="পালং শাক" /></div>
+          <div class="panel">
+            <h3>এই সবজি সম্পর্কে</h3>
+            <p class="muted" style="font-size: 12px; margin: 0">
+              স্থানীয়ভাবে উৎপাদিত পালং শাক। কৃষক ও উৎপাদনস্থল বেছে নিয়ে কিনুন।
+            </p>
+          </div>
+          <!-- নমুনা মজুত নেই অবস্থা: দেখতে "hidden" সরিয়ে দিন -->
+          <div class="soldout-notice" hidden>
+            <b>আজ মজুত নেই</b>
+            <span
+              >এখন কোনো কৃষকের কাছে পালং শাক নেই। পরে আবার দেখুন।</span
+            >
+          </div>
+        </div>
+        <section class="detail-copy">
+          <span class="location-tag">তাজা ফসল · আজ উপলব্ধ</span>
+          <h1>পালং শাক</h1>
+          <div class="rating">
+            ★★★★★ <span class="muted">(নমুনা রেটিং)</span>
+          </div>
+          <p>
+            স্থানীয়ভাবে উৎপাদিত পাতাজাতীয় সবজি। কেনার আগে কৃষক, দাম ও দূরত্ব তুলনা করুন।
+          </p>
+          <div class="detail-price">
+            <span id="unitPrice">৳35</span>
+            <span class="unit">/ কেজি</span>
+          </div>
+
+          <label class="field-label">কৃষক বাছুন</label>
+          <p class="field-hint" style="margin: -3px 0 8px">
+            আপনি এই সবজিটি কোথা থেকে আসবে তা বাছছেন। কৃষকভেদে দাম ও দূরত্ব
+            ভিন্ন।
+          </p>
+          <div class="farmer-picker" role="radiogroup">
+            <button
+              type="button"
+              class="farmer-pick selected"
+              data-price="35"
+              role="radio"
+              aria-checked="true"
+            >
+              <span class="pick-check">✓</span>
+              <span class="pick-main"
+                ><b>রহিম উদ্দিন <span class="rating">★ 4.9</span></b
+                ><small>আপনার সবচেয়ে কাছে · সাভার · 2.4 কিমি</small></span
+              >
+              <span class="pick-price">৳35<i>/কেজি</i></span>
+            </button>
+            <button
+              type="button"
+              class="farmer-pick"
+              data-price="32"
+              role="radio"
+              aria-checked="false"
+            >
+              <span class="pick-check">✓</span>
+              <span class="pick-main"
+                ><b>আবদুল করিম <span class="rating">★ 4.7</span></b
+                ><small>বিরুলিয়া, সাভার · 5.1 কিমি</small></span
+              >
+              <span class="pick-price">৳32<i>/কেজি</i></span>
+            </button>
+            <button
+              type="button"
+              class="farmer-pick"
+              data-price="36"
+              role="radio"
+              aria-checked="false"
+            >
+              <span class="pick-check">✓</span>
+              <span class="pick-main"
+                ><b>ফাতেমা বেগম <span class="rating">★ 4.6</span></b
+                ><small>আশুলিয়া · 7.8 কিমি</small></span
+              >
+              <span class="pick-price">৳36<i>/কেজি</i></span>
+            </button>
+          </div>
+
+          <label class="field-label">পরিমাণ</label>
+          <div class="qty-line">
+            <div class="stepper">
+              <button
+                class="qty-btn"
+                data-dir="-1"
+                type="button"
+                aria-label="পরিমাণ কমান"
+              >
+                −
+              </button>
+              <span class="qty-val" id="qtyVal">1 কেজি</span>
+              <button
+                class="qty-btn"
+                data-dir="1"
+                type="button"
+                aria-label="পরিমাণ বাড়ান"
+              >
+                +
+              </button>
+            </div>
+            <span class="muted" style="font-size: 12px">প্রতি কেজির দাম</span>
+          </div>
+          <a class="btn add-btn" id="addBtn" href="cart.html"
+            >কার্টে যোগ করুন · ৳35</a
+          >
+
+          <div class="panel" style="margin-top: 18px">
+            <h3>ক্রেতাদের মতামত</h3>
+            <div class="rating">
+              ★★★★★
+              <span class="muted">“তাজা ও পরিষ্কার। সময়মতো পৌঁছেছে।”</span>
+            </div>
+            <small class="muted">— নুসরাত আ. · নমুনা মতামত</small>
+          </div>
+        </section>
+      </div>
+    </main>
+    <script>
+      (function () {
+        var price = 35;
+        var qty = 1;
+        var unit = document.getElementById("unitPrice");
+        var qtyVal = document.getElementById("qtyVal");
+        var addBtn = document.getElementById("addBtn");
+        var picks = Array.prototype.slice.call(
+          document.querySelectorAll(".farmer-pick"),
+        );
+        function render() {
+          unit.textContent = "৳" + price;
+          qtyVal.textContent = qty + " কেজি";
+          addBtn.textContent = "কার্টে যোগ করুন · ৳" + price * qty;
+        }
+        picks.forEach(function (p) {
+          p.addEventListener("click", function () {
+            picks.forEach(function (x) {
+              var on = x === p;
+              x.classList.toggle("selected", on);
+              x.setAttribute("aria-checked", on ? "true" : "false");
+            });
+            price = parseInt(p.getAttribute("data-price"), 10);
+            render();
+          });
+        });
+        Array.prototype.forEach.call(
+          document.querySelectorAll(".stepper .qty-btn"),
+          function (b) {
+            b.addEventListener("click", function () {
+              qty = Math.max(
+                1,
+                Math.min(99, qty + parseInt(b.getAttribute("data-dir"), 10)),
+              );
+              render();
+            });
+          },
+        );
+        render();
+      })();
+    </script>
+  </body>
+</html>

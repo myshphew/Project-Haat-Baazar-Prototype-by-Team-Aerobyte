@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="bn">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>হাট বাজার — খামার থেকে সরাসরি</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" type="image/png" href="../Haat%20Bazar%20Logo.png" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="shell">
+        <a class="brand" href="index.html"
+          ><img class="brand-mark" src="../Haat%20Bazar%20Logo.png" alt="" />হাট বাজার</a
+        >
+        <div class="search-wrap">
+          <label class="search"
+            >⌕
+            <input
+              id="searchInput"
+              placeholder="সবজি খুঁজুন..."
+              aria-label="খুঁজুন"
+          /></label>
+        </div>
+        <div class="top-actions">
+          <a class="icon-link" href="cart.html" aria-label="কার্ট"
+            ><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9.5" cy="20.5" r="1.5"/><circle cx="18.5" cy="20.5" r="1.5"/><path d="M2 3.5h3.2l2.7 13.1a1.8 1.8 0 0 0 1.8 1.4h8.4a1.8 1.8 0 0 0 1.8-1.4L21.5 7H6.4"/></svg><span class="count">2</span></a
+          ><a class="avatar" href="profile.html" aria-label="প্রোফাইল">ম</a>
+        </div>
+      </div>
+    </header>
+    <main class="shell content">
+      <section class="hero">
+        <div class="eyebrow">কাছের কৃষকের সবজি, আপনার পছন্দে</div>
+        <h1>কৃষকের হাত থেকে,<br />আপনার রান্নাঘরে।</h1>
+        <p>
+          ভালো খাবারের শুরু কাছাকাছি থেকে। কাছের কৃষকের উৎপাদিত সবজি, দাম ও উৎস একসঙ্গে দেখে পছন্দ করুন।
+        </p>
+        <a class="btn" href="#produce">তাজা সবজি দেখুন  →</a>
+      </section>
+      <div class="section-head">
+        <h2>ক্যাটাগরি অনুযায়ী কিনুন</h2>
+        <button class="link-btn" id="clearFilters" hidden>মুছুন</button>
+      </div>
+      <div class="categories" id="categories">
+        <a class="category" href="#produce" data-cat="leafy"
+          ><div class="cat-icon">🥬</div>
+          <b>পাতাজাতীয় সবজি</b><small>12 টি</small></a
+        ><a class="category" href="#produce" data-cat="root"
+          ><div class="cat-icon">🥕</div>
+          <b>মূলজাতীয় সবজি</b><small>18 টি</small></a
+        ><a class="category" href="#produce" data-cat="everyday"
+          ><div class="cat-icon">🍅</div>
+          <b>প্রতিদিনের সবজি</b><small>24 টি</small></a
+        ><a class="category" href="#produce" data-cat="seasonal"
+          ><div class="cat-icon">🥔</div>
+          <b>মৌসুমি</b><small>9 টি</small></a
+        >
+      </div>
+      <div class="section-head">
+        <h2>সবজি দেখুন</h2>
+        <span class="muted" id="resultCount" style="font-size: 12px"
+          >নমুনা পণ্য ও দাম</span
+        >
+      </div>
+      <div class="chips">
+        <button type="button" class="chip active" data-filter="all">সব সবজি</button
+        ><button type="button" class="chip" data-filter="nearby">কাছাকাছি</button
+        ><button type="button" class="chip" data-filter="leafy">পাতাজাতীয়</button
+        ><button type="button" class="chip" data-filter="root">মূলজাতীয়</button
+        ><button type="button" class="chip" data-filter="seasonal">মৌসুমি</button>
+      </div>
+      <div class="products" id="produce">
+        <a
+          class="product-card"
+          href="product.html"
+          data-name="পালং শাক স্পিনচ"
+          data-cat="leafy"
+          data-nearby="1"
+          ><div class="produce-art"><img src="../images/vegetables/palong-shak.jpg" alt="পালং শাক" /></div>
+          <div class="product-info">
+            <h3>পালং শাক</h3>
+            <div class="price">৳35 <span class="unit">/ কেজি</span></div>
+            <span class="location-tag">◉ সাভার, ঢাকা</span>
+            <div class="product-bottom">
+              <span class="muted" style="font-size: 12px">৩ জন কৃষকের কাছ থেকে</span
+              ><span class="card-arrow">→</span>
+            </div>
+          </div></a
+        ><a
+          class="product-card"
+          href="product.html"
+          data-name="গাজর ক্যারট"
+          data-cat="root"
+          data-nearby="1"
+          ><div
+            class="produce-art"
+            style="background: linear-gradient(135deg, #f4e9dc, #eadcc9)"
+          >
+            <img src="../images/vegetables/gajar.jpg" alt="গাজর" />
+          </div>
+          <div class="product-info">
+            <h3>গাজর</h3>
+            <div class="price">৳55 <span class="unit">/ কেজি</span></div>
+            <span class="location-tag">◉ কেরানীগঞ্জ, ঢাকা</span>
+            <div class="product-bottom">
+              <span class="muted" style="font-size: 12px">৪ জন কৃষকের কাছ থেকে</span
+              ><span class="card-arrow">→</span>
+            </div>
+          </div></a
+        ><a
+          class="product-card"
+          href="product.html"
+          data-name="পাকা টমেটো টমেটো"
+          data-cat="everyday"
+          ><div
+            class="produce-art"
+            style="background: linear-gradient(135deg, #f4e8e1, #f0ddd2)"
+          >
+            <img src="../images/vegetables/tomato.jpg" alt="পাকা টমেটো" />
+          </div>
+          <div class="product-info">
+            <h3>পাকা টমেটো</h3>
+            <div class="price">৳45 <span class="unit">/ কেজি</span></div>
+            <span class="location-tag">◉ নরসিংদী</span>
+            <div class="product-bottom">
+              <span class="muted" style="font-size: 12px">৫ জন কৃষকের কাছ থেকে</span
+              ><span class="card-arrow">→</span>
+            </div>
+          </div></a
+        ><a
+          class="product-card"
+          href="product.html"
+          data-name="আলু পটাটো"
+          data-cat="seasonal root"
+          ><div
+            class="produce-art"
+            style="background: linear-gradient(135deg, #eee8dc, #e9e1ce)"
+          >
+            <img src="../images/vegetables/alu.jpg" alt="আলু" />
+          </div>
+          <div class="product-info">
+            <h3>আলু</h3>
+            <div class="price">৳30 <span class="unit">/ কেজি</span></div>
+            <span class="location-tag">◉ মুন্সিগঞ্জ</span>
+            <div class="product-bottom">
+              <span class="muted" style="font-size: 12px">৬ জন কৃষকের কাছ থেকে</span
+              ><span class="card-arrow">→</span>
+            </div>
+          </div></a
+        ><a
+          class="product-card sold-out"
+          href="product.html"
+          data-name="বেগুন এগপ্ল্যান্ট"
+          data-cat="everyday seasonal"
+          ><div
+            class="produce-art"
+            style="background: linear-gradient(135deg, #e9e4ef, #e0d9ea)"
+          >
+            <img src="../images/vegetables/begun.jpg" alt="বেগুন" />
+          </div>
+          <div class="product-info">
+            <h3>বেগুন</h3>
+            <div class="price">৳40 <span class="unit">/ কেজি</span></div>
+            <span class="badge-sold">আজ মজুত নেই</span>
+            <div class="product-bottom">
+              <span class="muted" style="font-size: 12px">পরে আবার</span
+              ><span class="card-arrow">→</span>
+            </div>
+          </div></a
+        >
+      </div>
+      <div class="empty-state" id="noResults" hidden>
+        <div class="es-icon">🔍</div>
+        <h3>কোনো সবজি পাওয়া যায়নি</h3>
+        <p>অন্যভাবে খুঁজুন, অথবা ফিল্টার মুছে সবগুলো দেখুন।</p>
+        <button class="btn" id="clearFilters2" type="button">
+          ফিল্টার মুছুন
+        </button>
+      </div>
+      <p class="footer-note">
+        ন্যায্য মূল্য। তাজা সবজি। শক্তিশালী সমাজ।
+      </p>
+    </main>
+    <script>
+      (function () {
+        var input = document.getElementById("searchInput");
+        var cards = Array.prototype.slice.call(
+          document.querySelectorAll(".product-card"),
+        );
+        var chips = Array.prototype.slice.call(
+          document.querySelectorAll(".chip[data-filter]"),
+        );
+        var cats = Array.prototype.slice.call(
+          document.querySelectorAll(".category[data-cat]"),
+        );
+        var count = document.getElementById("resultCount");
+        var empty = document.getElementById("noResults");
+        var clearBtn = document.getElementById("clearFilters");
+        var labels = {
+          all: "সব সবজি",
+          nearby: "কাছাকাছি",
+          leafy: "পাতাজাতীয় সবজি",
+          root: "মূলজাতীয় সবজি",
+          seasonal: "মৌসুমি",
+          everyday: "প্রতিদিনের সবজি",
+        };
+        var filter = "all";
+
+        function apply() {
+          var q = (input.value || "").trim().toLowerCase();
+          var shown = 0;
+          cards.forEach(function (c) {
+            var cats_ = (c.getAttribute("data-cat") || "").split(" ");
+            var matchFilter =
+              filter === "all" ||
+              (filter === "nearby"
+                ? c.getAttribute("data-nearby") === "1"
+                : cats_.indexOf(filter) > -1);
+            var matchQuery =
+              !q || (c.getAttribute("data-name") || "").indexOf(q) > -1;
+            var ok = matchFilter && matchQuery;
+            c.hidden = !ok;
+            if (ok) shown++;
+          });
+          var active = filter !== "all" || !!q;
+          clearBtn.hidden = !active;
+          empty.hidden = shown > 0;
+          count.textContent = active
+            ? shown + " / " + cards.length + " দেখানো হচ্ছে · নমুনা"
+            : "নমুনা পণ্য ও দাম";
+          chips.forEach(function (ch) {
+            ch.classList.toggle(
+              "active",
+              ch.getAttribute("data-filter") === filter,
+            );
+          });
+          cats.forEach(function (ct) {
+            ct.classList.toggle("active", ct.getAttribute("data-cat") === filter);
+          });
+        }
+
+        function reset() {
+          filter = "all";
+          input.value = "";
+          apply();
+        }
+
+        chips.forEach(function (ch) {
+          ch.addEventListener("click", function () {
+            filter = ch.getAttribute("data-filter");
+            apply();
+          });
+        });
+        cats.forEach(function (ct) {
+          ct.addEventListener("click", function () {
+            filter = ct.getAttribute("data-cat");
+            apply();
+          });
+        });
+        input.addEventListener("input", apply);
+        clearBtn.addEventListener("click", reset);
+        document
+          .getElementById("clearFilters2")
+          .addEventListener("click", reset);
+        apply();
+      })();
+    </script>
+  </body>
+</html>

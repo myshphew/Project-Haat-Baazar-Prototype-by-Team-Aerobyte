@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="bn">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>মজুত — হাট বাজার</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" type="image/png" href="../Haat%20Bazar%20Logo.png" />
+  </head>
+  <body>
+    <div class="layout">
+      <aside class="sidebar">
+        <div class="side-brand">
+          <a class="brand" href="index.html"
+            ><img class="brand-mark" src="../Haat%20Bazar%20Logo.png" alt="" />হাট বাজার</a
+          >
+          <div class="side-sub">কৃষক পোর্টাল</div>
+        </div>
+        <a class="nav-link" href="index.html">◷  আজ</a
+        ><a class="nav-link active" href="listings.html"
+          >▤  মজুত</a
+        ><a class="nav-link" href="upload.html">＋  পণ্য যোগ করুন</a>
+      </aside>
+      <div class="main">
+        <header class="topbar">
+          <a class="brand" href="index.html"
+            ><img class="brand-mark" src="../Haat%20Bazar%20Logo.png" alt="" />হাট বাজার</a
+          >
+          <div class="top-right">
+            <a class="avatar" href="profile.html" aria-label="প্রোফাইল">র</a>
+          </div>
+        </header>
+        <main class="page">
+          <div class="welcome">
+            <div>
+              <h1>মজুত</h1>
+              <p>প্রতিটি সবজির মজুত ও পরিমাণ দেখুন, প্রয়োজনে হালনাগাদ করুন।</p>
+            </div>
+            <a class="btn" href="upload.html">＋ পণ্য যোগ করুন</a>
+          </div>
+          <div class="stats">
+            <div class="stat">
+              <small>সক্রিয় মজুত</small><strong id="statActive">03</strong
+              ><span>● ক্রেতাদের জন্য উপলব্ধ</span>
+            </div>
+            <div class="stat">
+              <small>মোট মজুত</small><strong id="statKg">130 কেজি</strong
+              ><span>সব মজুতের মোট</span>
+            </div>
+          </div>
+          <div class="section-head">
+            <h2>সব সবজি</h2>
+            <span class="muted" style="font-size: 12px"
+              >নমুনা তথ্য</span
+            >
+          </div>
+          <div class="chips">
+            <button type="button" class="chip active" data-filter="all">সব</button
+            ><button type="button" class="chip" data-filter="available">মজুত আছে</button
+            ><button type="button" class="chip" data-filter="sold">মজুত নেই</button>
+          </div>
+          <div class="listing-grid" style="margin-top: 12px">
+            <div
+              class="listing-card"
+              data-kg="45"
+              data-status="available"
+            >
+              <div class="listing-head">
+                <div class="veg-icon"><img src="../images/vegetables/palong-shak.jpg" alt="পালং শাক" /></div>
+                <div class="listing-name">
+                  <b>পালং শাক</b><small>৳35 / কেজি</small>
+                </div>
+                <span class="status">মজুত আছে</span>
+              </div>
+              <div class="listing-foot">
+                <div class="qty-wrap">
+                  <small class="muted">মজুত</small>
+                  <div class="qty-stepper" data-kg="45">
+                    <button
+                      class="qty-btn"
+                      data-dir="-1"
+                      type="button"
+                      aria-label="পালং শাকের পরিমাণ কমান"
+                    >
+                      −
+                    </button>
+                    <span class="qty-val">45 কেজি</span>
+                    <button
+                      class="qty-btn"
+                      data-dir="1"
+                      type="button"
+                      aria-label="পালং শাকের পরিমাণ বাড়ান"
+                    >
+                      +
+                    </button>
+                  </div>
+                </div>
+                <a class="edit-link" href="upload.html">সম্পাদনা</a>
+              </div>
+            </div>
+            <div
+              class="listing-card"
+              data-kg="60"
+              data-status="available"
+            >
+              <div class="listing-head">
+                <div class="veg-icon"><img src="../images/vegetables/tomato.jpg" alt="টমেটো" /></div>
+                <div class="listing-name">
+                  <b>টমেটো</b><small>৳42 / কেজি</small>
+                </div>
+                <span class="status">মজুত আছে</span>
+              </div>
+              <div class="listing-foot">
+                <div class="qty-wrap">
+                  <small class="muted">মজুত</small>
+                  <div class="qty-stepper" data-kg="60">
+                    <button
+                      class="qty-btn"
+                      data-dir="-1"
+                      type="button"
+                      aria-label="টমেটোর পরিমাণ কমান"
+                    >
+                      −
+                    </button>
+                    <span class="qty-val">60 কেজি</span>
+                    <button
+                      class="qty-btn"
+                      data-dir="1"
+                      type="button"
+                      aria-label="টমেটোর পরিমাণ বাড়ান"
+                    >
+                      +
+                    </button>
+                  </div>
+                </div>
+                <a class="edit-link" href="upload.html">সম্পাদনা</a>
+              </div>
+            </div>
+            <div
+              class="listing-card"
+              data-kg="25"
+              data-status="available"
+            >
+              <div class="listing-head">
+                <div class="veg-icon"><img src="../images/vegetables/gajar.jpg" alt="গাজর" /></div>
+                <div class="listing-name">
+                  <b>গাজর</b><small>৳50 / কেজি</small>
+                </div>
+                <span class="status">মজুত আছে</span>
+              </div>
+              <div class="listing-foot">
+                <div class="qty-wrap">
+                  <small class="muted">মজুত</small>
+                  <div class="qty-stepper" data-kg="25">
+                    <button
+                      class="qty-btn"
+                      data-dir="-1"
+                      type="button"
+                      aria-label="গাজরের পরিমাণ কমান"
+                    >
+                      −
+                    </button>
+                    <span class="qty-val">25 কেজি</span>
+                    <button
+                      class="qty-btn"
+                      data-dir="1"
+                      type="button"
+                      aria-label="গাজরের পরিমাণ বাড়ান"
+                    >
+                      +
+                    </button>
+                  </div>
+                </div>
+                <a class="edit-link" href="upload.html">সম্পাদনা</a>
+              </div>
+            </div>
+            <div class="listing-card" data-kg="0" data-status="sold">
+              <div class="listing-head">
+                <div class="veg-icon"><img src="../images/vegetables/alu.jpg" alt="আলু" /></div>
+                <div class="listing-name">
+                  <b>আলু</b><small>৳28 / কেজি</small>
+                </div>
+                <span class="status pending">মজুত নেই</span>
+              </div>
+              <div class="listing-foot">
+                <div class="qty-wrap">
+                  <small class="muted">মজুত</small>
+                  <div class="qty-stepper" data-kg="0">
+                    <button
+                      class="qty-btn"
+                      data-dir="-1"
+                      type="button"
+                      aria-label="আলুর পরিমাণ কমান"
+                    >
+                      −
+                    </button>
+                    <span class="qty-val">0 কেজি</span>
+                    <button
+                      class="qty-btn"
+                      data-dir="1"
+                      type="button"
+                      aria-label="আলুর পরিমাণ বাড়ান"
+                    >
+                      +
+                    </button>
+                  </div>
+                </div>
+                <a class="edit-link" href="upload.html">সম্পাদনা</a>
+              </div>
+            </div>
+          </div>
+          <div class="empty" id="listEmpty" hidden>
+            এই ফিল্টারে কোনো মজুত পাওয়া যায়নি।
+          </div>
+        </main>
+      </div>
+    </div>
+    <nav class="mobile-nav">
+      <a href="index.html"><b>◷</b>আজ</a
+      ><a class="primary" href="upload.html"><b>＋</b>পণ্য যোগ</a
+      ><a class="active" href="listings.html"><b>▤</b>মজুত</a>
+    </nav>
+    <script>
+      (function () {
+        var cards = Array.prototype.slice.call(
+          document.querySelectorAll(".listing-card"),
+        );
+        var chips = Array.prototype.slice.call(
+          document.querySelectorAll(".chip[data-filter]"),
+        );
+        var empty = document.getElementById("listEmpty");
+        var current = "all";
+
+        function applyFilter() {
+          var shown = 0;
+          cards.forEach(function (c) {
+            var ok =
+              current === "all" ||
+              c.getAttribute("data-status") === current;
+            c.hidden = !ok;
+            if (ok) shown++;
+          });
+          if (empty) empty.hidden = shown > 0;
+        }
+
+        function refreshStats() {
+          var active = 0;
+          var total = 0;
+          cards.forEach(function (c) {
+            var v = parseInt(c.getAttribute("data-kg"), 10) || 0;
+            if (v > 0) active++;
+            total += v;
+          });
+          document.getElementById("statActive").textContent =
+            active < 10 ? "0" + active : active;
+          document.getElementById("statKg").textContent = total + " কেজি";
+        }
+
+        chips.forEach(function (ch) {
+          ch.addEventListener("click", function () {
+            current = ch.getAttribute("data-filter");
+            chips.forEach(function (x) {
+              x.classList.toggle("active", x === ch);
+            });
+            applyFilter();
+          });
+        });
+
+        cards.forEach(function (card) {
+          var s = card.querySelector(".qty-stepper");
+          var val = parseInt(s.getAttribute("data-kg"), 10);
+          var out = s.querySelector(".qty-val");
+          s.querySelectorAll(".qty-btn").forEach(function (b) {
+            b.addEventListener("click", function () {
+              val = Math.max(0, val + parseInt(b.getAttribute("data-dir"), 10));
+              s.setAttribute("data-kg", val);
+              out.textContent = val + " কেজি";
+              card.setAttribute("data-kg", val);
+              var st = card.querySelector(".status");
+              var sold = val <= 0;
+              st.textContent = sold ? "মজুত নেই" : "মজুত আছে";
+              st.classList.toggle("pending", sold);
+              card.setAttribute("data-status", sold ? "sold" : "available");
+              refreshStats();
+              applyFilter();
+            });
+          });
+        });
+
+        refreshStats();
+        applyFilter();
+      })();
+    </script>
+  </body>
+</html>
